@@ -215,7 +215,7 @@ export function Indicador({ etiqueta, valor, detalle, icono: Icono, color = '#3b
       <div className="flex items-start justify-between">
         <div>
           <p className="text-sm text-tinta-500">{etiqueta}</p>
-          <p className="text-2xl font-semibold text-tinta-900 mt-1">{valor}</p>
+          <p className="text-xl xl:text-2xl font-semibold text-tinta-900 mt-1 whitespace-nowrap">{valor}</p>
           {detalle && <p className="text-xs text-tinta-500 mt-1">{detalle}</p>}
         </div>
         {Icono && (
@@ -264,7 +264,7 @@ export function Tabla({ columnas, filas, vacio = 'Sin registros', onFila, clave 
               className={cx('border-b border-slate-50 last:border-0', onFila && 'cursor-pointer hover:bg-slate-50')}
             >
               {columnas.map((c) => (
-                <td key={c.titulo} className={cx('px-4 py-3 text-tinta-900', c.className)}>
+                <td key={c.titulo} className={cx('px-4 py-3 text-tinta-900 whitespace-nowrap', c.className)}>
                   {c.render ? c.render(f) : f[c.campo]}
                 </td>
               ))}

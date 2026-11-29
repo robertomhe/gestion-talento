@@ -96,7 +96,7 @@ export default function Colaborador() {
           </svg>
         </div>
         <div className="px-5 sm:px-8 pb-2">
-          <div className="flex flex-col sm:flex-row sm:items-end gap-4 -mt-12 sm:-mt-14">
+          <div className="relative flex flex-col sm:flex-row sm:items-end gap-4 -mt-12 sm:-mt-14">
             <div className="relative w-fit">
               <Avatar persona={p} tam={112} className="ring-4 ring-white" />
               {esAdmin && (
